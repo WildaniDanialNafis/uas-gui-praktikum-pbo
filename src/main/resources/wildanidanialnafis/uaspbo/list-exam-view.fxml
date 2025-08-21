@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="652.0" prefWidth="1149.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.ListExamController" stylesheets="@../../Style/list-exam-in-admin-view.css">
+   <children>
+      <TableView fx:id="testTable" layoutX="134.0" layoutY="125.0" prefHeight="200.0" prefWidth="963.0">
+         <columns>
+            <TableColumn fx:id="testTitleColumn" prefWidth="426.0" text="Test Title" />
+            <TableColumn fx:id="timeFromColumn" prefWidth="108.0" text="From" />
+            <TableColumn fx:id="timeToColumn" prefWidth="110.0" text="To" />
+            <TableColumn fx:id="statusColumn" prefWidth="104.0" text="Status" />
+            <TableColumn fx:id="actionColumn" prefWidth="214.0" text="Action" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

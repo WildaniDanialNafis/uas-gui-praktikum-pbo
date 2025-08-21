@@ -1,0 +1,60 @@
+/* create-exam-view.css */
+
+/* Set the background color of the AnchorPane */
+#createExamController {
+    -fx-background-color: #371F44; /* Dark purple background */
+}
+
+/* Set the text color for labels */
+Label {
+    -fx-text-fill: #ffffff; /* White text color for labels */
+}
+
+/* Set the background color for text area and buttons */
+.text-area, .button {
+    -fx-background-color: #ffffff; /* White background */
+    -fx-text-fill: #000000; /* Black text color */
+}
+
+/* Set the background color for text field */
+.text-field {
+    -fx-background-color: #ffffff; /* White background for text field */
+    -fx-text-fill: #000000; /* Black text color for text field */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 3); /* Subtle black shadow with radius 5 */
+}
+
+/* Set the background color for date picker */
+.date-picker {
+    -fx-background-color: #ffffff; /* White background for date picker */
+    -fx-text-fill: #000000; /* Black text color for date picker */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 3); /* Subtle black shadow with radius 5 */
+}
+
+/* Set the background color and text color for submit button */
+#submitButton {
+    -fx-background-color: #371F44; /* Dark purple background for submit button */
+    -fx-text-fill: #ffffff; /* White text color for submit button */
+}
+
+/* Button Hover Effect */
+#submitButton:hover {
+    -fx-background-color: #55457d; /* Darker purple on hover */
+}
+
+/* Set the background color for AnchorPanes used as containers */
+#statusContainer, #titleContainer, #dateFromContainer, #dateToContainer, #hourFromContainer, #hourToContainer, #minuteFromContainer, #minuteToContainer, #timerContainer{
+    -fx-background-color: #371F44; /* Dark purple background for containers */
+    -fx-background-radius: 5px 5px 0 0;
+}
+
+/* Set the drop shadow for Spinner */
+.spinner {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 3); /* Subtle black shadow with radius 5 */
+}
+
+/* Set the drop shadow for TextArea */
+.text-area {
+    -fx-background-color: #ffffff; /* White background for text area */
+    -fx-text-fill: #000000; /* Black text color for text area */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 3); /* Subtle black shadow with radius 5 */
+}

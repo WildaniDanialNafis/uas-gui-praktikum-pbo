@@ -1,0 +1,57 @@
+/* Set the background color of the TableView */
+#testTable {
+    -fx-background-color: #f8f8f8; /* Light gray background */
+}
+
+/* Set the column header styles */
+#testTable .column-header {
+    -fx-text-fill: #ffffff; /* White column header text color */
+}
+
+/* Set the row styles */
+#testTable .table-row-cell {
+    -fx-background-color: #ffffff; /* White background for default rows */
+    -fx-text-fill: #000000; /* Black text color for default rows */
+}
+
+/* Alternate Row Color */
+#testTable .table-row-cell:odd {
+    -fx-background-color: #f2f2f2; /* Light gray background for alternate rows */
+}
+
+/* Selected Row Color */
+#testTable .table-row-cell:selected {
+    -fx-background-color: #009879; /* Teal background for selected row */
+    -fx-text-fill: #ffffff; /* Black text color for selected row */
+}
+
+/* Hovered Row Color */
+#testTable .table-row-cell:hover {
+    -fx-background-color: #e0e0e0; /* Light gray background for hovered row */
+    -fx-text-fill: #000000; /* Black text color for hovered row */
+}
+
+/* Set the button color */
+#createExamButton {
+    -fx-background-color: #371F44; /* Dark purple button background color */
+    -fx-text-fill: #ffffff; /* White button text color */
+}
+
+/* Button Hover Effect */
+#createExamButton:hover {
+    -fx-background-color: #55457d; /* Darker purple on hover */
+}
+
+/* Set the button color for action column */
+.table-cell .button {
+    -fx-background-color: #371F44; /* Dark purple button background color */
+    -fx-text-fill: #ffffff; /* White button text color */
+}
+
+/* Button Hover Effect */
+.table-cell .button:hover {
+    -fx-background-color: #55457d; /* Darker purple on hover */
+}
+
+
+

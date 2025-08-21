@@ -1,0 +1,25 @@
+.menu-links {
+    -fx-background-color: none;
+}
+.nav-link {
+    -fx-background-radius:4;
+    -fx-background-color: white;
+}
+
+.nav-text {
+    -fx-fill: black;
+}
+
+.nav-link:hover {
+    -fx-background-color:  #371F44;
+}
+
+.nav-link:hover .nav-text {
+    -fx-fill: white;
+}
+
+
+
+
+
+

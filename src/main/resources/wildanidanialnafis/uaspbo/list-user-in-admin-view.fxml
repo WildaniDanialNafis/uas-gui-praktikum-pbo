@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="652.0" prefWidth="1149.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.ListUserInAdminController">
+   <children>
+      <TableView fx:id="siswaTable" layoutX="141.0" layoutY="59.0" prefHeight="290.0" prefWidth="385.0">
+         <columns>
+            <TableColumn fx:id="usernameColumn" prefWidth="97.0" text="Username" />
+            <TableColumn fx:id="fullnameColumn" prefWidth="107.0" text="Nama" />
+            <TableColumn fx:id="emailColumn" prefWidth="180.0" text="Email" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

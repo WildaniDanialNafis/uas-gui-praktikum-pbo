@@ -1,0 +1,45 @@
+.master-container {
+    -fx-background-color: linear-gradient(to right, #4b0082 0%, #800080 100%);
+}
+
+.main-container {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, #808080, 100, 0, 0, 0);
+}
+
+
+.input-field {
+    -fx-border-width: 0;
+    -fx-background-color: transparent;
+    -fx-background-color: white;
+    -fx-content: "";
+    -fx-border-width: 0 0 2 0;
+    -fx-position-shape: false;
+    -fx-shape: "";
+    -fx-position: absolute;
+    -fx-height: 2px;
+    -fx-width: 100%;
+    -fx-border-color: linear-gradient(to right, #4b0082 0%, #a040a0 100%);
+    -fx-left: 0;
+    -fx-bottom: 0;
+    -fx-transition: all 0.3s ease;
+}
+
+.signup-button {
+    -fx-font-size: 16px;
+    -fx-border-width: 0;
+    -fx-outline: none;
+    -fx-background-color: linear-gradient(to right, #4b0082 0%, #800080 100%);
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+}
+
+.login-container {
+    -fx-background-radius: 18px;
+    -fx-background-color: linear-gradient(to right, #4b0082 0%, #800080 100%);
+}
+
+.login-label {
+    -fx-text-fill: white;
+}

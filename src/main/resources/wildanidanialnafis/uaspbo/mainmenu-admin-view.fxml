@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1366.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.MainMenuAdminController">
+   <children>
+      <AnchorPane maxHeight="100.0" prefHeight="75.0" prefWidth="1366.0" style="-fx-background-color: #6E3F87;">
+         <children>
+            <ToggleButton fx:id="navButton" layoutX="1274.0" layoutY="13.0" maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" mnemonicParsing="false" style="-fx-background-color: #6E3F87;">
+               <graphic>
+                  <AnchorPane maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #6E3F87;">
+                     <children>
+                        <Line endX="-75.0" layoutX="113.0" layoutY="24.0" startX="-100.0" strokeLineCap="ROUND" strokeWidth="5.0" />
+                        <Line endX="-75.0" layoutX="113.0" layoutY="14.0" startX="-100.0" strokeLineCap="ROUND" strokeWidth="5.0" />
+                        <Line endX="-75.0" layoutX="113.0" layoutY="34.0" startX="-100.0" strokeLineCap="ROUND" strokeWidth="5.0" />
+                     </children>
+                  </AnchorPane>
+               </graphic>
+            </ToggleButton>
+            <Label layoutX="35.0" layoutY="20.0" text="Cinnamon" textFill="WHITE">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutY="75.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #3A2147;">
+         <children>
+            <Accordion fx:id="accordion" prefHeight="575.0" prefWidth="202.0">
+              <panes>
+                <TitledPane fx:id="userPane" animated="false" style="-fx-background-color: #3A2147;" text="Tabel Siswa">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: #3A2147;" />
+                  </content>
+                </TitledPane>
+                <TitledPane fx:id="examPane" animated="false" style="-fx-background-color: #3A2147;" text="Tabel Test">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: #3A2147;" />
+                  </content>
+                </TitledPane>
+                <TitledPane animated="false" text="untitled 3">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: #3A2147;" />
+                  </content>
+                </TitledPane>
+              </panes>
+            </Accordion>
+         </children>
+      </AnchorPane>
+      <ScrollPane fx:id="mainScrollPane" layoutX="247.0" layoutY="75.0" prefHeight="575.0" prefWidth="1119.0">
+         <content>
+            <VBox fx:id="contentContainerVBox" prefHeight="629.0" prefWidth="1149.0">
+               <children>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+       <VBox fx:id="sidebar" layoutY="75.0" styleClass="close">
+           <ListView fx:id="menuLinks" styleClass="menu-links">
+               <HBox onMouseEntered="#handleSearchEntered" onMouseExited="#handleSearchExited" spacing="10" styleClass="nav-link">
+                   <StackPane>
+                       <ImageView fx:id="searchView">
+                           <Image url="@search.png" />
+                       </ImageView>
+                   </StackPane>
+                   <TextField promptText="Search..." />
+                   <padding>
+                       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                   </padding>
+               </HBox>
+
+               <HBox fx:id="homeLink" alignment="CENTER_LEFT" onMouseClicked="#handleHomeClicked" onMouseEntered="#handleHomeEntered" onMouseExited="#handleHomeExited" spacing="10" styleClass="nav-link">
+                   <ImageView fx:id="homeView">
+                       <Image url="@home.png" />
+                   </ImageView>
+                   <Text styleClass="nav-text">Dashboard</Text>
+                   <padding>
+                       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                   </padding>
+               </HBox>
+
+               <HBox fx:id="examLink" alignment="CENTER_LEFT" onMouseEntered="#handleExamEntered" onMouseExited="#handleExamExited" spacing="10" styleClass="nav-link">
+                   <ImageView fx:id="examView">
+                       <Image url="@category.png" />
+                   </ImageView>
+                   <Text styleClass="nav-text">Exam</Text>
+                   <padding>
+                       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                   </padding>
+               </HBox>
+
+               <HBox fx:id="analyzeLink" alignment="CENTER_LEFT" onMouseEntered="#handleAnalyzeEntered" onMouseExited="#handleAnalyzeExited" spacing="10" styleClass="nav-link">
+                   <ImageView fx:id="analyzeView">
+                       <Image url="@chart.png" />
+                   </ImageView>
+                   <Text styleClass="nav-text">Analytics</Text>
+                   <padding>
+                       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                   </padding>
+               </HBox>
+
+               <HBox fx:id="historyLink" alignment="CENTER_LEFT" onMouseEntered="#handleHistoryEntered" onMouseExited="#handleHistoryExited" spacing="10" styleClass="nav-link">
+                   <ImageView fx:id="historyView">
+                       <Image url="@history.png" />
+                   </ImageView>
+                   <Text styleClass="nav-text">History</Text>
+                   <padding>
+                       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                   </padding>
+               </HBox>
+
+           </ListView>
+
+           <ListView>
+               <HBox alignment="CENTER_LEFT" onMouseClicked="#handleLogoutClicked" spacing="10" styleClass="bottom-content">
+                   <ImageView>
+                       <Image url="@logout.png" />
+                   </ImageView>
+                   <Text styleClass="nav-text">Logout</Text>
+                   <padding>
+                       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                   </padding>
+               </HBox>
+           </ListView>
+       </VBox>
+   </children>
+</AnchorPane>

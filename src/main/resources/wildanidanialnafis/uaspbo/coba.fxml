@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/16" stylesheets="@../../Style/coba.css" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.CobaController">
+    <children>
+        <VBox alignment="CENTER" spacing="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <Label text="Login Form" styleClass="title"/>
+
+            <GridPane>
+                <columnConstraints>
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0"/>
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0"/>
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES"/>
+                </rowConstraints>
+
+                <Label text="Email Address" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField GridPane.columnIndex="1" GridPane.rowIndex="0" promptText="Email Address"/>
+
+                <Label text="Password" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <PasswordField GridPane.columnIndex="1" GridPane.rowIndex="1" promptText="Password"/>
+
+                <CheckBox text="Remember me" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <Hyperlink text="Forgot password?" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+                <Button text="Login" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+
+                <Hyperlink text="Not a member? Signup now" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+            </GridPane>
+        </VBox>
+    </children>
+</AnchorPane>

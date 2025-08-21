@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="1366.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.QuestionsController">
+   <content>
+      <VBox prefHeight="1000.0" prefWidth="1350.0">
+         <children>
+            <AnchorPane maxHeight="100.0" prefHeight="75.0" prefWidth="1351.0" style="-fx-background-color: #6E3F87;">
+               <children>
+                  <ToggleButton fx:id="navButton" layoutX="1274.0" layoutY="13.0" maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" mnemonicParsing="false" style="-fx-background-color: #6E3F87;">
+                     <graphic>
+                        <AnchorPane maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" prefHeight="50.0" prefWidth="50.0" style="-fx-background-color: #6E3F87;">
+                           <children>
+                              <Line endX="-75.0" layoutX="113.0" layoutY="24.0" startX="-100.0" strokeLineCap="ROUND" strokeWidth="5.0" />
+                              <Line endX="-75.0" layoutX="113.0" layoutY="14.0" startX="-100.0" strokeLineCap="ROUND" strokeWidth="5.0" />
+                              <Line endX="-75.0" layoutX="113.0" layoutY="34.0" startX="-100.0" strokeLineCap="ROUND" strokeWidth="5.0" />
+                           </children>
+                        </AnchorPane>
+                     </graphic>
+                  </ToggleButton>
+                  <Label layoutX="93.0" layoutY="15.0" text="UAS Semester 3" textFill="WHITE">
+                     <font>
+                        <Font size="30.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="usernameLabel" layoutX="1111.0" layoutY="20.0" text="Cinnamon" textFill="WHITE">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="rootContainer" prefHeight="650.0" prefWidth="1322.0">
+               <children>
+                  <AnchorPane fx:id="questionsContainer" layoutX="87.0" layoutY="86.0" prefHeight="405.0" prefWidth="1179.0" style="-fx-background-color: #D9D9D9;">
+                     <children>
+                        <VBox fx:id="vBoxContainer" prefHeight="407.0" prefWidth="1180.0" />
+                     </children>
+                  </AnchorPane>
+                  <Label fx:id="questionCountLabel" layoutX="98.0" layoutY="22.0" text="Soal 1 / 40">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <ScrollPane fx:id="navPane" layoutX="1089.0" prefHeight="405.0" prefWidth="335.0" style="-fx-background-color: #3A2147;">
+                     <content>
+                        <VBox fx:id="vBoxNavigation" alignment="TOP_RIGHT" prefWidth="320.0" style="-fx-background-color: #3A2147;">
+                           <padding>
+                              <Insets left="15.0" right="15.0" />
+                           </padding>
+                        </VBox>
+                     </content>
+                  </ScrollPane>
+                  <Button fx:id="prevButton" layoutX="87.0" layoutY="513.0" mnemonicParsing="false" text="&lt; Prev" />
+                  <Button fx:id="nextButton" layoutX="157.0" layoutY="513.0" mnemonicParsing="false" text="Next &gt;" />
+                  <Button fx:id="submitExamButton" layoutX="232.0" layoutY="513.0" mnemonicParsing="false" text="Submit Exam" />
+                  <AnchorPane fx:id="timerContainer" layoutX="198.0" layoutY="5.0" prefHeight="61.0" prefWidth="119.0">
+                     <children>
+                        <Label fx:id="timerLabel" layoutX="14.0" layoutY="22.0" text="Label" />
+                     </children>
+                  </AnchorPane>
+               </children>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </AnchorPane>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

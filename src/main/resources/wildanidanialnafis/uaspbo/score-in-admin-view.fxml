@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="652.0" prefWidth="1149.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.ScoreInAdminVi">
+   <children>
+      <TableView fx:id="testTable" layoutX="144.0" layoutY="135.0" prefHeight="200.0" prefWidth="963.0">
+         <columns>
+            <TableColumn fx:id="fullnameColumn" prefWidth="320.0" text="User " />
+            <TableColumn fx:id="examNameColumn" prefWidth="292.0" text="Nama Ujian" />
+            <TableColumn fx:id="workingTimeColumn" prefWidth="196.0" text="Waktu Pengerjaan" />
+            <TableColumn fx:id="scoreColumn" prefWidth="154.0" text="Nilai" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

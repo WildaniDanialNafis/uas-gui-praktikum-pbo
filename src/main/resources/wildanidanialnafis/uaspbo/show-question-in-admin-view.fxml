@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wildanidanialnafis.uaspbo.controller.ShowQuestionInAdminController">
+   <children>
+      <AnchorPane layoutX="25.0" layoutY="25.0" prefHeight="350.0" prefWidth="550.0" style="-fx-background-color: #D9D9D9;">
+         <children>
+            <VBox fx:id="vBoxContainer" layoutX="25.0" layoutY="25.0" prefHeight="300.0" prefWidth="500.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
